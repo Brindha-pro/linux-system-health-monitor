@@ -1,0 +1,7 @@
+[INFO] server started
+[DEBUG] connection successs
+[ERROR] file not found
+[INFO] Job completed
+[WARNING] Low memory
+[ERROR] Time out
+

@@ -1,0 +1,12 @@
+let g:netrw_dirhistmax  =10
+let g:netrw_dirhistcnt =3
+let g:netrw_dirhist_3='/home/lenovo/newfile1.txt'
+let g:netrw_dirhist_2='/home/lenovo/data_processing.py'
+let g:netrw_dirhist_1='/home/lenovo/team_data.py'
+let g:netrw_dirhist_0='/home/lenovo/python_learning.py'
+let g:netrw_dirhist_9='/home/lenovo/.vim'
+let g:netrw_dirhist_8='/home/lenovo/python_learning.py'
+let g:netrw_dirhist_7='/home/lenovo/.vim'
+let g:netrw_dirhist_6='/home/lenovo'
+let g:netrw_dirhist_5='/home/lenovo/python_learning.py'
+let g:netrw_dirhist_4='/home/lenovo'
